@@ -1,0 +1,28 @@
+c:\users\luis1\onedrive\documentos\visual studio 2013\Projects\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.dll
+c:\users\luis1\onedrive\documentos\visual studio 2013\Projects\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.pdb
+c:\users\luis1\onedrive\documentos\visual studio 2013\Projects\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.dll
+c:\users\luis1\onedrive\documentos\visual studio 2013\Projects\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.pdb
+c:\users\luis1\onedrive\documentos\visual studio 2013\Projects\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.csprojResolveAssemblyReference.cache
+c:\users\luis1\onedrive\documentos\visual studio 2013\Projects\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.dll
+c:\users\luis1\onedrive\documentos\visual studio 2013\Projects\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.pdb
+C:\Users\luis1\Desktop\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\Users\luis1\Desktop\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\Users\luis1\Desktop\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\Users\luis1\Desktop\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\Users\luis1\Desktop\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.csprojResolveAssemblyReference.cache
+C:\Users\luis1\Desktop\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\Users\luis1\Desktop\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.pdb
+C:\Users\luis1\OneDrive\Escritorio\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.dll
+C:\Users\luis1\OneDrive\Escritorio\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.pdb
+C:\Users\luis1\OneDrive\Escritorio\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.dll
+C:\Users\luis1\OneDrive\Escritorio\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.pdb
+C:\Users\luis1\OneDrive\Escritorio\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.csprojResolveAssemblyReference.cache
+C:\Users\luis1\OneDrive\Escritorio\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.dll
+C:\Users\luis1\OneDrive\Escritorio\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.pdb
+D:\PC\1. ITSSNP\5to.Semestre\Proyecto Reballing\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.dll
+D:\PC\1. ITSSNP\5to.Semestre\Proyecto Reballing\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaNegocio.pdb
+D:\PC\1. ITSSNP\5to.Semestre\Proyecto Reballing\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.dll
+D:\PC\1. ITSSNP\5to.Semestre\Proyecto Reballing\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\bin\Debug\CapaDatos.pdb
+D:\PC\1. ITSSNP\5to.Semestre\Proyecto Reballing\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.csprojResolveAssemblyReference.cache
+D:\PC\1. ITSSNP\5to.Semestre\Proyecto Reballing\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.dll
+D:\PC\1. ITSSNP\5to.Semestre\Proyecto Reballing\Reballingexe\Reballingexe\Reballingexe\CapaNegocio\obj\Debug\CapaNegocio.pdb

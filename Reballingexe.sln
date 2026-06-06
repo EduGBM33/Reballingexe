@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.21005.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapaPresentacion", "CapaPresentacion\CapaPresentacion.csproj", "{A2D5DC25-01B8-496E-A72B-9CAF13FAFB3A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapaNegocio", "CapaNegocio\CapaNegocio.csproj", "{BA292260-FEFE-4232-B228-0286E6C20A07}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CapaDatos", "CapaDatos\CapaDatos.csproj", "{04081B1B-12E2-4E79-87B2-659C66287A78}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A2D5DC25-01B8-496E-A72B-9CAF13FAFB3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2D5DC25-01B8-496E-A72B-9CAF13FAFB3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2D5DC25-01B8-496E-A72B-9CAF13FAFB3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2D5DC25-01B8-496E-A72B-9CAF13FAFB3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BA292260-FEFE-4232-B228-0286E6C20A07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA292260-FEFE-4232-B228-0286E6C20A07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA292260-FEFE-4232-B228-0286E6C20A07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA292260-FEFE-4232-B228-0286E6C20A07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04081B1B-12E2-4E79-87B2-659C66287A78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04081B1B-12E2-4E79-87B2-659C66287A78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04081B1B-12E2-4E79-87B2-659C66287A78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04081B1B-12E2-4E79-87B2-659C66287A78}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
